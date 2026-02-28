@@ -1,79 +1,147 @@
-# 🏛️ Proyecto Semanal: Modelado de Entidades con TypeScript
+# 🏛️ Proyecto Semanal: Modelado de Entidades – Centro de Spa
 
-## 🎯 Objetivo
+## 📌 Descripción
 
-Aplicar los fundamentos de TypeScript para modelar entidades y operaciones básicas de un dominio asignado (biblioteca, farmacia, gimnasio, restaurante, etc.).
+Este proyecto implementa el modelado de entidades para un **Centro de Spa**, permitiendo gestionar servicios de masajes y estética, terapeutas y reservas mediante el uso de **TypeScript**.
 
----
+Se aplican conceptos clave como:
 
-## 📋 Instrucciones
+* Interfaces
+* Type unions
+* Type literals
+* Funciones tipadas
+* Modelado de entidades
 
-1. Lee este README completo.
-2. Adapta el proyecto a tu **dominio asignado** (ej: libros, medicamentos, miembros, platillos, etc.).
-3. Trabaja en los archivos de `starter/` siguiendo los TODOs y comentarios.
-4. Implementa las entidades, tipos y funciones requeridas.
-5. Ejecuta y prueba tu código con `pnpm start`.
-6. Compara con la solución en `solution/` solo si es necesario.
-
----
-
-## 🏷️ Formato de Entrega
-
-- Todo el código en `starter/`
-- README breve describiendo tu dominio y decisiones
-- El código debe compilar y ejecutarse sin errores
+El objetivo es representar la estructura básica de un sistema real de gestión de spa.
 
 ---
 
-## ✅ Criterios de Éxito
+## 🎯 Objetivos
 
-- Modelaste correctamente las entidades principales de tu dominio
-- Usaste interfaces y types para definir estructuras
-- Implementaste funciones con tipos explícitos
-- Usaste al menos un type union y un type literal
-- Incluiste comentarios qué/para/impacto en el código
-- El código es claro, limpio y bien organizado
+**QUÉ:**
+Modelar las entidades principales de un centro de spa usando TypeScript.
 
----
+**PARA:**
+Representar servicios, terapeutas y reservas dentro de un sistema estructurado.
 
-## 💡 Ejemplos de Adaptación por Dominio
-
-- **Biblioteca**: Book, Author, Loan
-- **Farmacia**: Medicine, Sale, Stock
-- **Gimnasio**: Member, Routine, Attendance
-- **Restaurante**: Dish, Table, Order
+**IMPACTO:**
+Permite organizar la información del negocio, mejorar el control de reservas y facilitar el desarrollo de sistemas más complejos en el futuro.
 
 ---
 
-## 📝 Checklist
+## 🧩 Entidades implementadas
 
-- [ ] Definí interfaces y types para entidades
-- [ ] Implementé funciones con tipos explícitos
-- [ ] Usé type unions y literales
-- [ ] Comenté el código con qué/para/impacto
-- [ ] Probé el código y funciona correctamente
+### Servicio
+
+Representa los tratamientos ofrecidos por el spa.
+
+**Propiedades:**
+
+* id
+* nombre
+* categoria
+* duracionMinutos
+* precio
+* estado
 
 ---
 
-## ▶️ Ejecución
+### Terapeuta
 
-```bash
-cd 3-proyecto
-pnpm install
-pnpm start
+Representa el personal que realiza los servicios.
+
+**Propiedades:**
+
+* id
+* nombre
+* especialidad
+* activo
+
+---
+
+### Reserva
+
+Representa una cita agendada por un cliente.
+
+**Propiedades:**
+
+* id
+* cliente
+* servicioId
+* terapeutaId
+* fecha
+* estado
+
+---
+
+## 🧪 Funciones implementadas
+
+* Crear servicios
+* Listar servicios
+* Filtrar servicios por estado
+* Crear reservas
+* Listar reservas
+* Filtrar reservas por estado
+
+---
+
+## 🛠️ Tecnologías utilizadas
+
+* TypeScript
+* Node.js
+* TSX
+
+---
+
+## ▶️ Cómo ejecutar el proyecto
+
+1. Instalar dependencias:
+
+```
+npm install
+```
+
+2. Ejecutar el proyecto:
+
+```
+npm start
 ```
 
 ---
 
-## 🔗 Recursos
+## 📂 Estructura del proyecto
 
-- [TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/2/objects.html)
-- [Ejercicios Semana 01](../2-ejercicios/)
+```
+3-proyecto
+│
+├── starter
+│   └── index.ts
+│
+├── package.json
+├── tsconfig.json
+└── README.md
+```
 
 ---
 
-## 🚦 ¡Recuerda!
+## 📊 Ejemplo de uso
 
-- El proyecto debe ser **original** y adaptado a tu dominio
-- No copies implementaciones de otros estudiantes
-- Usa la solución solo como referencia final
+El sistema permite crear servicios como:
+
+* Masaje relajante
+* Limpieza facial
+
+Y registrar reservas de clientes.
+
+---
+
+## 👨‍💻 Autor
+
+Yeison Fernandez
+Tecnólogo en Desarrollo de Software – SENA
+
+---
+
+## ✅ Resultado
+
+Se logró implementar un modelo funcional utilizando buenas prácticas de tipado, permitiendo representar el funcionamiento básico de un centro de spa.
